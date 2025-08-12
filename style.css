@@ -1,0 +1,58 @@
+body {
+    font-family: sans-serif;
+    background-color: #121212; /* 어두운 배경 */
+    color: #000000; /* 밝은 글씨 */
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    text-align: center;
+    padding: 2rem;
+    border-bottom: 1px solid #000000;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    color: #000000;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    transition: transform 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05); /* 마우스를 올리면 확대 */
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    border-top: 1px solid #000000;
+    margin-top: 2rem;
+}
+
+body {background-image : url('white-paper-texture.jpg');
+    background-size: cover;
+    background-position: center;
+}
